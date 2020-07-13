@@ -1,0 +1,10 @@
+# Template engines
+* [tide-tera](https://github.com/jbr/tide-tera)
+* [tide-handlebars](https://github.com/No9/tide-handlebars)
+
+# Auth
+* [tide-http-auth](https://github.com/chrisdickinson/tide-http-auth)
+
+# Middleware
+* [tide-compress](https://github.com/Fishrock123/tide-compress)
+* [tide-trace](https://github.com/no9/tide-trace)
