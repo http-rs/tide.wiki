@@ -10,5 +10,5 @@
 * [tide-trace](https://github.com/no9/tide-trace)
 
 # Example applications
-* https://github.com/jbr/tide-example
-* https://github.com/yoshuawuyts/playground-tide-mongodb
+* [tide-example](https://github.com/jbr/tide-example) (sqlx + askama)
+* [playground-tide-mongodb](https://github.com/yoshuawuyts/playground-tide-mongodb)
