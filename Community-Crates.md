@@ -1,6 +1,7 @@
 # Template engines
 * [tide-tera](https://github.com/jbr/tide-tera)
 * [tide-handlebars](https://github.com/No9/tide-handlebars)
+* [askama](https://github.com/djc/askama) (includes support for tide)
 
 # Auth
 * [tide-http-auth](https://github.com/chrisdickinson/tide-http-auth)
