@@ -11,3 +11,4 @@
 
 # Example applications
 * https://github.com/jbr/tide-example
+* https://github.com/yoshuawuyts/playground-tide-mongodb
