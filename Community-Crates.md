@@ -8,3 +8,6 @@
 # Middleware
 * [tide-compress](https://github.com/Fishrock123/tide-compress)
 * [tide-trace](https://github.com/no9/tide-trace)
+
+# Example applications
+* https://github.com/jbr/tide-example
